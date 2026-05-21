@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "773450941563",
+    "project_id": "jatrenammaprid",
+    "storage_bucket": "jatrenammaprid.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773450941563:android:03cbe232960c1c7c444ede",
+        "android_client_info": {
+          "package_name": "com.example.jatrenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiN8WZEgCYYXkuuDz0tLXy0F1CKXQ6vcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773450941563:android:13645ccac449f076444ede",
+        "android_client_info": {
+          "package_name": "om.example.jatrenammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDiN8WZEgCYYXkuuDz0tLXy0F1CKXQ6vcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
