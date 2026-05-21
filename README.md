@@ -29,3 +29,4 @@ The app is designed to help users improve their skills through a modern mobile l
 ---
 
 ## Project Structure
+<img width="717" height="604" alt="image" src="https://github.com/user-attachments/assets/c4780988-bede-4062-8125-3320c5e05bb0" />
